@@ -13,10 +13,10 @@
         <input class="input w-full" type="number" min="0.00000001" max="1000000000" step="any" :value="modelValue.threshold" required @input="number('threshold', $event)" />
       </label>
       <label class="space-y-1 text-sm">第一档倍率
-        <input class="input w-full" type="number" min="0.0001" max="100" step="0.01" :value="modelValue.first_rate" required @input="number('first_rate', $event)" />
+        <input class="input w-full" type="number" min="0.0001" max="100" step="any" :value="modelValue.first_rate" required @input="number('first_rate', $event)" />
       </label>
       <label class="space-y-1 text-sm">超出部分倍率
-        <input class="input w-full" type="number" min="0.0001" max="100" step="0.01" :value="modelValue.excess_rate" required @input="number('excess_rate', $event)" />
+        <input class="input w-full" type="number" min="0.0001" max="100" step="any" :value="modelValue.excess_rate" required @input="number('excess_rate', $event)" />
       </label>
     </div>
     <p v-if="modelValue.enabled" class="text-sm text-gray-500">
